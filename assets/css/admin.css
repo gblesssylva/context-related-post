@@ -1,0 +1,45 @@
+.crp-admin-header {
+	align-items: center;
+	border-bottom: 3px solid #d60000;
+	display: flex;
+	gap: 12px;
+	margin: 0 0 18px;
+	padding: 12px 0;
+}
+
+.crp-admin-logo {
+	height: 34px;
+	width: 34px;
+}
+
+.crp-admin-title {
+	color: #000;
+	font-size: 18px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.crp-admin-subtitle {
+	color: #444;
+	font-size: 13px;
+	margin: 2px 0 0;
+}
+
+.crp-admin-card {
+	background: #fff;
+	border: 1px solid #d0d0d0;
+	border-left: 4px solid #000;
+	padding: 14px 16px;
+}
+
+.crp-admin-card h2 {
+	color: #000;
+	font-size: 14px;
+	margin: 0 0 10px;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+
+.crp-admin-card a {
+	color: #d60000;
+}
